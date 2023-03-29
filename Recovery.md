@@ -8,6 +8,7 @@ efac = parameter.Constant(1.0)
 ef = white_signals.MeasurementNoise(efac=efac)
 # timing model
 tm = gp_signals.TimingModel()
+# Hyperbolic model parameters
 hyp = memory_block_hyp()
 
 # full model is sum of components
