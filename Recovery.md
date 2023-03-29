@@ -1,6 +1,7 @@
 ## Injection Parameters: 
-$\log_{10} S=-6, \log_{10} M \ [\text{in } M_\odot]=10, b=70 \zeta, e_t=1.15, q=1, \alpha_\text{GW}=4 \ \text{hr},\delta_{GW}=-45^\circ, \psi=0^\circ \text{  and } i=0. $
+$\log_{10} S=-6, \log_{10} M \ [\text{in } M_\odot]=10, b=70 \zeta, e_t=1.15, q=1, \alpha_\text{GW}=4 \ \text{hr},\delta_{GW}=-45^\circ, \psi=0^\circ \text{  and } i=0. $ \ 
 
+The script is available [here](https://github.com/subhajitphy/gwhyp_search).
 ## Recovery
 
 ### Case1:
