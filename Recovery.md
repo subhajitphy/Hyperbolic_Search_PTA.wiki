@@ -1,6 +1,18 @@
 ## Injection Parameters: 
 $\log_{10} S=-6, \log_{10} M \ [\text{in } M_\odot]=10, b=70 \zeta, e_t=1.15, q=1, \alpha_\text{GW}=4 \ \text{hr},\delta_{GW}=-45^\circ, \psi=0^\circ \text{  and } i=0. $   
 \
+Our model consists of :
+```
+efac = parameter.Constant(1.0)
+# white noise
+ef = white_signals.MeasurementNoise(efac=efac)
+# timing model
+tm = gp_signals.TimingModel()
+hyp = memory_block_hyp()
+
+# full model is sum of components
+model = ef + tm +hyp
+```
 The script is available [here](https://github.com/subhajitphy/gwhyp_search).
 ## Recovery
 
