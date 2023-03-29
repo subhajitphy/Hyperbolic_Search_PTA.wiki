@@ -13,6 +13,8 @@ hyp = memory_block_hyp()
 
 # full model is sum of components
 model = ef + tm +hyp
+
+nstep=int(1e5)
 ```
 The script is available [here](https://github.com/subhajitphy/gwhyp_search).
 ## Recovery
