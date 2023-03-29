@@ -1,3 +1,6 @@
+## Injection Parameters: 
+$\log_{10} S=-6, \log_{10} M=10, b=70 \zeta, e_t=1.15, q=1, \alpha_\text{GW}=4 \ \text{hr},\delta_{GW}=-45^\circ, \psi=0^\circ \text{  and } i=0. $
+
 ## Recovery
 
 ### Case1:
