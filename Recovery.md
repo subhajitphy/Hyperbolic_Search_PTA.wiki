@@ -87,4 +87,27 @@ def memory_block_hyp(
 ```
 <img src="https://user-images.githubusercontent.com/107269864/228687533-97ec210d-a70a-4469-b6d7-6e34b0be2deb.png" width=50% height=50%>
 
+### Case4:
+#### With 32 PSRS:
+We fix $M$ and $q$.
+```
+inc0=0;q0=1;M0=1e10
+
+
+def memory_block_hyp(
+    cos_gwtheta=np.sin(DEC_GW),
+    gwphi=RA_GW,
+    psi=0,
+    cos_inc=np.cos(inc0),
+    log10_M=np.log10(M0),
+    q=q0,
+    b=Uniform(50,100)("hyp_b"),
+    e0=1.15,
+    log10_S=Uniform(-7,-5)("hyp_S"),
+    tref=tref1):
+    return Deterministic(hyp_pta_res(cos_gwtheta=cos_gwtheta,gwphi=gwphi,psi=psi,cos_inc=cos_inc
+                                     ,log10_M=log10_M,q=q,b=b,e0=e0,log10_S=log10_S,tref=tref),name="hyp")
+
+```
+<img src="https://user-images.githubusercontent.com/107269864/229108039-1bc247ef-a94d-437a-9eb7-f959fb9c4373.png" width=50% height=50%>
 
