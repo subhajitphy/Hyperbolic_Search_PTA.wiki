@@ -38,7 +38,7 @@ def memory_block_hyp(
     return Deterministic(hyp_pta_res(cos_gwtheta=cos_gwtheta,gwphi=gwphi,psi=psi,cos_inc=cos_inc
                                      ,log10_M=log10_M,q=q,b=b,e0=e0,log10_S=log10_S,tref=tref),name="hyp")
 ```
-<img src="https://user-images.githubusercontent.com/107269864/228686051-45f34e60-f7b0-4268-b34f-676258abf949.png" width=50% height=50%>
+<img src="https://user-images.githubusercontent.com/107269864/228686051-45f34e60-f7b0-4268-b34f-676258abf949.png" width=70% height=70%>
 
 ### Case2:
 #### With 20 PSRS:
@@ -62,7 +62,7 @@ def memory_block_hyp(
                                      ,log10_M=log10_M,q=q,b=b,e0=e0,log10_S=log10_S,tref=tref),name="hyp")
 
 ```
-<img src="https://user-images.githubusercontent.com/107269864/228687313-06f09c79-1511-40e1-b8d7-f5d4aa6a980c.png" width=50% height=50%>
+<img src="https://user-images.githubusercontent.com/107269864/228687313-06f09c79-1511-40e1-b8d7-f5d4aa6a980c.png" width=70% height=70%>
 
 ### Case3:
 #### With 20 PSRS:
@@ -85,7 +85,7 @@ def memory_block_hyp(
     return Deterministic(hyp_pta_res(cos_gwtheta=cos_gwtheta,gwphi=gwphi,psi=psi,cos_inc=cos_inc
                                      ,log10_M=log10_M,q=q,b=b,e0=e0,log10_S=log10_S,tref=tref),name="hyp")
 ```
-<img src="https://user-images.githubusercontent.com/107269864/228687533-97ec210d-a70a-4469-b6d7-6e34b0be2deb.png" width=50% height=50%>
+<img src="https://user-images.githubusercontent.com/107269864/228687533-97ec210d-a70a-4469-b6d7-6e34b0be2deb.png" width=70% height=70%>
 
 ### Case4:
 #### With 32 PSRS:
@@ -109,5 +109,5 @@ def memory_block_hyp(
                                      ,log10_M=log10_M,q=q,b=b,e0=e0,log10_S=log10_S,tref=tref),name="hyp")
 
 ```
-<img src="https://user-images.githubusercontent.com/107269864/229108039-1bc247ef-a94d-437a-9eb7-f959fb9c4373.png" width=50% height=50%>
+<img src="https://user-images.githubusercontent.com/107269864/229108039-1bc247ef-a94d-437a-9eb7-f959fb9c4373.png" width=70% height=70%>
 
